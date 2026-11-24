@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>働き方の資料｜ReLUMI pilates 天王寺</title>
+<script>
+(function () {
+  try {
+    document.documentElement.setAttribute('data-view', document.documentElement.clientWidth < 700 ? 'phone' : 'wide');
+  } catch (e) {}
+})();
+</script>
 <style>
   :root {
     --ink: #2a2723;
@@ -199,40 +206,9 @@
   .gt .rk { align-items: flex-start; color: var(--gold-deep); font-weight: 800; font-size: 18px; padding-left: 14px; white-space: nowrap; }
   .gt .s { font-size: 15px; font-weight: 600; line-height: 1.35; color: var(--muted); }
   .gt .num small { font-size: 0.5em; }
-  @media (max-width: 699px) {
-    .kz { white-space: normal; font-size: 32px !important; }
-    .fx { white-space: normal; font-size: 20px; }
-    .sup .it { padding: 8px 0; }
-    /* 抜き出し表はスマホでは縦2列（消化売上｜月収）に組み替える */
-    .kt { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, auto); grid-auto-flow: column; }
-    .kt > div { border-left: 0; border-bottom: 1px solid var(--line); }
-    .kt > div:nth-child(n+7) { border-left: 1px solid var(--line); }
-    .kt > div:nth-child(6), .kt > div:nth-child(12) { border-bottom: 0; }
-    .kt .kh { justify-content: center; padding-left: 2px; }
-    /* 6か月の目安の表はスマホでは「1か月目・3か月後・6か月後」の3つの札に組み替える（順番はorderで並べ替え） */
-    .gt { display: flex; flex-direction: column; }
-    .gt .on { flex-wrap: wrap; }
-    .gt .on .num + .s { flex-basis: 100%; text-align: right; margin-top: -4px; }
-    .gt > div { flex-direction: row; justify-content: space-between; gap: 8px; border-left: 0; border-top: 1px solid var(--line); padding: 8px 14px; min-height: 44px; text-align: right; }
-    .gt > div:nth-child(4n+1) { display: none; }
-    .gt > div > :first-child { margin-left: auto; }
-    .gt .num { font-size: 26px !important; }
-    .gt .gh { justify-content: center; text-align: center; font-size: 18px; border-top: 1px solid var(--gold-pale); }
-    .gt > div:nth-child(2) { order: 10; border-top: 0; }
-    .gt > div:nth-child(3) { order: 20; }
-    .gt > div:nth-child(4) { order: 30; }
-    .gt > div:nth-child(6) { order: 11; } .gt > div:nth-child(10) { order: 12; } .gt > div:nth-child(14) { order: 13; } .gt > div:nth-child(18) { order: 14; }
-    .gt > div:nth-child(7) { order: 21; } .gt > div:nth-child(11) { order: 22; } .gt > div:nth-child(15) { order: 23; } .gt > div:nth-child(19) { order: 24; }
-    .gt > div:nth-child(8) { order: 31; } .gt > div:nth-child(12) { order: 32; } .gt > div:nth-child(16) { order: 33; } .gt > div:nth-child(20) { order: 34; }
-    .gt > div:nth-child(n+6):nth-child(-n+8)::before { content: "担当のお客様"; }
-    .gt > div:nth-child(n+10):nth-child(-n+12)::before { content: "1か月のレッスン"; }
-    .gt > div:nth-child(n+14):nth-child(-n+16)::before { content: "消化売上"; }
-    .gt > div:nth-child(n+18):nth-child(-n+20)::before { content: "月収"; }
-    .gt > div::before { color: var(--gold-deep); font-weight: 800; font-size: 15px; text-align: left; white-space: nowrap; }
-    .box.nw { height: auto !important; flex-direction: column !important; align-items: flex-start !important; gap: 2px !important; padding: 8px 14px !important; }
-  }
+  
 
-  /* 公開ページ用: 画面幅700px以上は、各スライドを画面幅に合わせて縮める */
+  /* 公開ページ用: 各スライドを画面幅に合わせて縮める（横長表示） */
   html { -webkit-text-size-adjust: 100%; }
   body { overflow-x: hidden; }
   .wrap { width: 100%; max-width: 960px; margin: 0 auto; padding: 0 12px; }
@@ -243,74 +219,165 @@
   .foot { padding: 6px 0 28px; text-align: center; }
   .slide { position: relative; width: 100%; aspect-ratio: 960 / 540; margin: 0 0 14px; overflow: hidden; }
   .slide .page { margin: 0; position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+
+  /* 表示の切り替え */
+  .vbar { display: flex; gap: 8px; justify-content: center; padding: 6px 0 10px; }
+  .vbar button { flex: 1; max-width: 240px; min-height: 44px; padding: 6px 8px; border: 1.5px solid var(--gold-deep);
+    background: #fff; color: var(--gold-deep); font: inherit; font-size: 16px; font-weight: 800; line-height: 1.3;
+    border-radius: 4px; cursor: pointer; }
+  .vbar button[aria-pressed="true"] { background: var(--gold-deep); color: #fff; }
+  .vbar button:focus-visible, .head .pdf:focus-visible, .foot .pdf:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+  @media (max-width: 699px) {
+    .wrap { padding: 0 12px; }
+    .head { padding: 16px 16px 6px; }
+    .foot { padding: 6px 16px 28px; }
+    .vbar { position: sticky; top: 0; z-index: 10; padding: 8px 12px; background: var(--ivory); border-bottom: 1px solid var(--gold-pale); margin: 0 -12px 10px; }
+  }
   @media print {
-    .head, .foot { display: none; }
+    .head, .foot, .vbar { display: none; }
     .wrap { padding: 0; max-width: none; }
     .slide { width: 960px; height: 540px; aspect-ratio: auto; margin: 0; }
     .slide .page { transform: none !important; }
   }
 
-  /* 画面幅700px未満（スマホ）: スライドを縮めず、縦1列に並べ直して文字を大きいまま読めるようにする。
-     正本のインラインstyle（高さ・幅・flex）は !important で上書きする（PDFの見た目は変えない） */
-  @media (max-width: 699px) {
-    .wrap { padding: 0; }
-    .head { padding: 18px 16px 10px; }
-    .foot { padding: 6px 16px 28px; }
-    .slide { aspect-ratio: auto; height: auto; overflow: visible; margin: 0 0 10px; }
-    .slide .page { position: static; width: auto; height: auto; transform: none !important; margin: 0; padding: 22px 16px 16px; overflow: visible; }
-    .page .ch, .page .ttl, .page .main, .page .sum, .page .ft { position: static; width: auto; height: auto; }
-    .page .ch { font-size: 16px !important; }
-    .page .main [style*="font-size:38px"] { font-size: 28px !important; }
-    .cover .st br { display: none; }
-    .page .ttl { font-size: 23px; line-height: 1.4; white-space: normal; margin: 4px 0 16px; }
-    .page .main { gap: 12px; }
-    .page .sum { margin-top: 18px; padding: 4px 0 4px 12px; font-size: 17px; white-space: normal; line-height: 1.5; }
-    .page .ft { margin-top: 14px; }
+  @media screen {
+  html[data-view=phone] #wide { display: none; }
+  html:not([data-view=phone]) #phone { display: none; }
+  html[data-view=phone], html[data-view=phone] body { background: var(--ivory); }
+html[data-view=phone] .kz{white-space: normal; font-size: 32px !important;}
+html[data-view=phone] .fx{white-space: normal; font-size: 20px;}
+html[data-view=phone] .sup .it{padding: 8px 0;}
+html[data-view=phone] .kt{grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, auto); grid-auto-flow: column;}
+html[data-view=phone] .kt > div{border-left: 0; border-bottom: 1px solid var(--line);}
+html[data-view=phone] .kt > div:nth-child(n+7){border-left: 1px solid var(--line);}
+html[data-view=phone] .kt > div:nth-child(6),html[data-view=phone] .kt > div:nth-child(12){border-bottom: 0;}
+html[data-view=phone] .kt .kh{justify-content: center; padding-left: 2px;}
+html[data-view=phone] .gt{display: flex; flex-direction: column;}
+html[data-view=phone] .gt .on{flex-wrap: wrap;}
+html[data-view=phone] .gt .on .num + .s{flex-basis: 100%; text-align: right; margin-top: -4px;}
+html[data-view=phone] .gt > div{flex-direction: row; justify-content: space-between; gap: 8px; border-left: 0; border-top: 1px solid var(--line); padding: 8px 14px; min-height: 44px; text-align: right;}
+html[data-view=phone] .gt > div:nth-child(4n+1){display: none;}
+html[data-view=phone] .gt > div > :first-child{margin-left: auto;}
+html[data-view=phone] .gt .num{font-size: 26px !important;}
+html[data-view=phone] .gt .gh{justify-content: center; text-align: center; font-size: 18px; border-top: 1px solid var(--gold-pale);}
+html[data-view=phone] .gt > div:nth-child(2){order: 10; border-top: 0;}
+html[data-view=phone] .gt > div:nth-child(3){order: 20;}
+html[data-view=phone] .gt > div:nth-child(4){order: 30;}
+html[data-view=phone] .gt > div:nth-child(6){order: 11;}
+html[data-view=phone] .gt > div:nth-child(10){order: 12;}
+html[data-view=phone] .gt > div:nth-child(14){order: 13;}
+html[data-view=phone] .gt > div:nth-child(18){order: 14;}
+html[data-view=phone] .gt > div:nth-child(7){order: 21;}
+html[data-view=phone] .gt > div:nth-child(11){order: 22;}
+html[data-view=phone] .gt > div:nth-child(15){order: 23;}
+html[data-view=phone] .gt > div:nth-child(19){order: 24;}
+html[data-view=phone] .gt > div:nth-child(8){order: 31;}
+html[data-view=phone] .gt > div:nth-child(12){order: 32;}
+html[data-view=phone] .gt > div:nth-child(16){order: 33;}
+html[data-view=phone] .gt > div:nth-child(20){order: 34;}
+html[data-view=phone] .gt > div:nth-child(n+6):nth-child(-n+8)::before{content: "担当のお客様";}
+html[data-view=phone] .gt > div:nth-child(n+10):nth-child(-n+12)::before{content: "1か月のレッスン";}
+html[data-view=phone] .gt > div:nth-child(n+14):nth-child(-n+16)::before{content: "消化売上";}
+html[data-view=phone] .gt > div:nth-child(n+18):nth-child(-n+20)::before{content: "月収";}
+html[data-view=phone] .gt > div::before{color: var(--gold-deep); font-weight: 800; font-size: 15px; text-align: left; white-space: nowrap;}
+html[data-view=phone] .box.nw{height: auto !important; flex-direction: column !important; align-items: flex-start !important; gap: 2px !important; padding: 8px 14px !important;}
+html[data-view=phone] .wrap{max-width: 560px; padding: 0;}
+html[data-view=phone] .vbar{margin: 0 0 6px;}
+html[data-view=phone] .slide{aspect-ratio: auto; height: auto; overflow: visible; margin: 0;}
+html[data-view=phone] .slide .page{position: static; width: auto; height: auto; transform: none !important; margin: 0; overflow: visible;
+    padding: 30px 20px 28px; border-top: 1px solid var(--gold-pale);
+    font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: break-word; line-break: strict;}
+html[data-view=phone] .slide:first-child .page{border-top: 0;}
+html[data-view=phone] .page br.x{display: none;}
+html[data-view=phone] .page .nb{white-space: nowrap;}
+html[data-view=phone] .page .ft{display: none;}
+html[data-view=phone] .page .ch{position: static; display: flex; align-items: baseline; gap: 10px; font-size: 16px; white-space: normal; letter-spacing: .04em; margin: 0 0 2px;}
+html[data-view=phone] .page .ch b{font-family: var(--serif); font-weight: 800; font-size: 34px; line-height: 1; letter-spacing: .04em;}
+html[data-view=phone] .page .ttl{position: static; width: auto; font-size: 23px; line-height: 1.5; white-space: normal; margin: 6px 0 18px;}
+html[data-view=phone] .slide.dup .ttl{display: none;}
+html[data-view=phone] .slide.dup .ch{margin-bottom: 16px;}
+html[data-view=phone] .page .main{position: static; width: auto; height: auto; gap: 12px;}
+html[data-view=phone] .page .main [style*="height"]{height: auto !important;}
+html[data-view=phone] .page .main [style*="width"]{width: auto !important;}
+html[data-view=phone] .page .main [style*="flex:"]{flex: none !important;}
+html[data-view=phone] .page .main [style*="white-space"]{white-space: normal !important;}
+html[data-view=phone] .page .main [style*="flex-wrap:nowrap"]{flex-wrap: wrap !important;}
+html[data-view=phone] .page .main [style*="font-size:38px"]{font-size: 28px !important;}
+html[data-view=phone] .box{padding: 14px 16px;}
+html[data-view=phone] .tx{font-size: 16px; line-height: 1.75;}
+html[data-view=phone] .hd{font-size: 18px; margin-bottom: 6px;}
+html[data-view=phone] .nt,html[data-view=phone] .tbl .v small,html[data-view=phone] .stp small,html[data-view=phone] .stairs .s small,html[data-view=phone] .leg,html[data-view=phone] .cover .cft,html[data-view=phone] .bar > div{font-size: 15px !important;}
+html[data-view=phone] .num small,html[data-view=phone] .gt .num small{font-size: max(15px, .42em);}
+html[data-view=phone] .num{font-size: min(var(--fs, 48px), 52px) !important; white-space: nowrap;}
+html[data-view=phone] .num .sub{font-size: 22px;}
+html[data-view=phone] .row,html[data-view=phone] .stk{flex-direction: column !important; align-items: stretch !important; gap: 12px;}
+html[data-view=phone] .stk{gap: 12px !important;}
+html[data-view=phone] .col{gap: 12px;}
+html[data-view=phone] .hrow{flex-wrap: wrap;}
+html[data-view=phone] .ar{width: auto !important; height: 30px; line-height: 30px; align-self: center;}
+html[data-view=phone] .ar::before{transform: rotate(90deg);}
+html[data-view=phone] .dot li{font-size: 16px;}
+html[data-view=phone] .chip{font-size: 16px;}
+html[data-view=phone] .sp{width: 10px;}
+html[data-view=phone] .tbl .r{align-items: flex-start; gap: 12px; padding: 10px 0 !important;}
+html[data-view=phone] .page .main .tbl .k{width: 5.2em !important; flex: none; font-size: 16px !important;}
+html[data-view=phone] .tbl .v{font-size: 16px;}
+html[data-view=phone] .page .main .tbl .v{font-size: 16px !important;}
+html[data-view=phone] .eq{flex-direction: column; align-items: stretch; gap: 4px;}
+html[data-view=phone] .eq .t,html[data-view=phone] .eq .t.y{flex: none; padding: 12px; white-space: normal; font-size: 19px;}
+html[data-view=phone] .eq .t.y{font-size: 24px;}
+html[data-view=phone] .eq .s{text-align: center; line-height: 1;}
+html[data-view=phone] .bar{flex-direction: column; height: auto;}
+html[data-view=phone] .bar > div{flex: none !important; flex-direction: row; justify-content: flex-start; gap: 10px; text-align: left; padding: 10px 12px;}
+html[data-view=phone] .bar b{font-size: 20px;}
+html[data-view=phone] .steps{flex-direction: column; gap: 4px;}
+html[data-view=phone] .stp{flex: none; white-space: normal; padding: 10px 8px; font-size: 16px;}
+html[data-view=phone] .sup .it{padding: 9px 0; font-size: 16px !important;}
+html[data-view=phone] .hw .num{font-size: 40px !important;}
+html[data-view=phone] .kz{white-space: normal; font-size: 30px !important;}
+html[data-view=phone] .page .main .pill{font-size: 16px !important;}
+html[data-view=phone] .page .main [style*="font-size:22px"]{font-size: 20px !important;}
+html[data-view=phone] .page .main .box [style*="font-size:30px"]{font-size: 26px !important;}
+html[data-view=phone] .box.nw{display: block !important; padding: 12px 16px !important;}
+html[data-view=phone] .box.nw > span{display: inline !important; margin: 0 !important; font-size: 17px !important;}
+html[data-view=phone] .kt{grid-template-columns: 1fr 1fr; grid-template-rows: repeat(6, auto); grid-auto-flow: column;}
+html[data-view=phone] .kt > div{border-left: 0; border-bottom: 1px solid var(--line); font-size: 18px; padding: 12px 4px; white-space: normal;}
+html[data-view=phone] .kt > div:nth-child(n+7){border-left: 1px solid var(--line);}
+html[data-view=phone] .kt > div:nth-child(6),html[data-view=phone] .kt > div:nth-child(12){border-bottom: 0;}
+html[data-view=phone] .kt .kh{justify-content: center; padding-left: 2px; font-size: 16px;}
+html[data-view=phone] .kt .kv{font-size: 26px;}
+html[data-view=phone] .kt .kv small{font-size: 15px;}
+html[data-view=phone] .fx{white-space: normal; font-size: 22px;}
+html[data-view=phone] .hol{height: 24px;}
+html[data-view=phone] .leg{font-size: 15px;}
+html[data-view=phone] .hrs{margin-top: 34px;}
+html[data-view=phone] .hrs .band div{font-size: 16px; text-align: center;}
+html[data-view=phone] .hrs .ax{font-size: 18px;}
+html[data-view=phone] .stairs .s{width: auto; height: auto; min-height: 44px; flex-wrap: wrap; padding: 8px 14px; font-size: 18px;}
+html[data-view=phone] .stairs .s1{margin-left: 0;}
+html[data-view=phone] .stairs .s2{margin-left: 6%;}
+html[data-view=phone] .stairs .s3{margin-left: 12%;}
+html[data-view=phone] .stairs .s4{margin-left: 18%;}
+html[data-view=phone] .cover::before{display: none;}
+html[data-view=phone] .slide .page.cover{padding: 36px 20px 30px;}
+html[data-view=phone] .cover .l,html[data-view=phone] .cover .r,html[data-view=phone] .cover .cft{position: static; width: auto;}
+html[data-view=phone] .cover h1{font-size: 46px; margin: 20px 0 14px; white-space: normal;}
+html[data-view=phone] .cover .pl{font-size: 17px;}
+html[data-view=phone] .cover .st{font-size: 22px; margin-bottom: 18px;}
+html[data-view=phone] .cover .sm{font-size: 16px; line-height: 1.8;}
+html[data-view=phone] .cover .r{margin-top: 24px;}
+html[data-view=phone] .cover .toc li{font-size: 17px; white-space: normal; padding: 11px 0;}
+html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
 
-    .page .main [style*="height"] { height: auto !important; }
-    .page .main [style*="width"] { width: auto !important; }
-    .page .main [style*="flex:"] { flex: none !important; }
-    .row, .stk { flex-direction: column !important; align-items: stretch !important; gap: 10px; }
-    .stk { gap: 12px !important; }
-    .col { gap: 10px; }
-    .ar { width: auto !important; height: 30px; line-height: 30px; align-self: center; }
-    .ar::before { transform: rotate(90deg); }
-    .num { font-size: min(var(--fs, 48px), 56px) !important; }
-    .num .sub { font-size: 22px; }
-    .nt, .tbl .v small, .stp small, .stairs .s small, .leg, .ft, .cover .cft, .bar > div { font-size: 15px !important; }
-    .page .main .tbl .k { width: 5.4em !important; flex: none; }
-    .tbl .r { align-items: flex-start; }
-    .sp { width: 10px; }
-
-    .eq { flex-direction: column; align-items: stretch; gap: 4px; }
-    .eq .t, .eq .t.y { flex: none; padding: 12px; }
-    .eq .s { text-align: center; line-height: 1; }
-    .bar { flex-direction: column; height: auto; }
-    .bar > div { flex: none !important; flex-direction: row; justify-content: flex-start; gap: 10px; text-align: left; padding: 10px 12px; }
-    .bar br { display: none; }
-    .steps { flex-direction: column; gap: 4px; }
-    .stp { flex: none; white-space: normal; padding: 10px 8px; }
-    .hrs .band div { font-size: 16px; }
-    .stairs .s { width: auto; height: auto; min-height: 44px; flex-wrap: wrap; padding: 8px 14px; }
-    .stairs .s1 { margin-left: 0; }
-    .stairs .s2 { margin-left: 6%; }
-    .stairs .s3 { margin-left: 12%; }
-    .stairs .s4 { margin-left: 18%; }
-
-    .cover::before { inset: 10px; }
-    .slide .page.cover { padding: 38px 24px 30px; }
-    .cover .l, .cover .r, .cover .cft { position: static; width: auto; }
-    .cover h1 { font-size: 50px; margin: 22px 0 16px; }
-    .cover .st { font-size: 22px; }
-    .cover .r { margin-top: 26px; }
-    .cover .toc li { white-space: normal; }
-    .cover .cft { display: block; margin-top: 24px; }
   }
+  @media print { #phone { display: none; } }
 </style>
 </head>
 <body>
 <div class="wrap">
 <div class="head">ReLUMI pilates 天王寺 働き方の資料<br><a class="pdf" href="hatarakikata_ReLUMI-pilates.pdf">PDFで見る・保存する</a></div>
+<div class="vbar" role="group" aria-label="表示の切り替え"><button type="button" data-v="phone" aria-pressed="false">スマホ向け</button><button type="button" data-v="wide" aria-pressed="false">横長（PDFと同じ）</button></div>
+<div id="wide">
 <div class="slide" data-n="1"><section class="page cover">
   <div class="l">
     <span class="pl">ReLUMI pilates 天王寺</span>
@@ -589,19 +656,329 @@
   </div>
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>9</span></div>
 </section></div>
+</div>
+<div id="phone">
+<div class="slide" data-n="1"><section class="page cover">
+  <div class="l">
+    <span class="pl">ReLUMI pilates 天王寺</span>
+    <h1><span class="em">働き方の<wbr>資料</span></h1>
+    <div class="st">予約の<wbr>取れない<wbr>人気インストラクター<br class="x">に<wbr>なる<wbr>ための<wbr>働き方</div>
+    <div class="sm">インストラクター<wbr>（正社員）を<wbr>希望される<wbr>方へ<br class="k">面接の<wbr>前に<wbr>お読みください。</div>
+  </div>
+  <div class="r">
+    <ul class="toc">
+      <li><span class="n">01</span>目指す姿</li>
+      <li><span class="n">02</span>仕事の<wbr>中身</li>
+      <li><span class="n">03</span>入社から<wbr>6か<wbr>月の<wbr>目安</li>
+      <li><span class="n">04</span>やってほしい<wbr>こと</li>
+      <li><span class="n">05</span>働き方の<wbr>考え方</li>
+      <li><span class="n">06</span>お給料</li>
+      <li><span class="n">07</span>勤務と<wbr>休日</li>
+      <li><span class="n">08</span>入社から、<wbr>その<wbr>先まで</li>
+    </ul>
+  </div>
+  <div class="cft">ReLUMI pilates 天王寺<wbr>（美容整体ReLUMI）<wbr>／2026年11月版</div>
+</section></div>
+<div class="slide" data-n="2"><section class="page">
+  <div class="ch"><b>01</b>　目指す姿</div>
+  <div class="ttl">姿勢美人に<wbr>なれる<wbr>店</div>
+  <div class="main">
+    <div class="row" style="flex:1">
+      <div class="col" style="flex:1.15">
+        <div class="eq">
+          <div class="t">美容整体</div><div class="s">＋</div>
+          <div class="t">マシン<br class="x">ピラティス</div><div class="s">＝</div>
+          <div class="t y">姿勢美人</div>
+        </div>
+        <div class="chips">
+          <span class="chip">女性専用</span>
+          <span class="chip">完全マンツーマン・個室</span>
+          <span class="chip">30〜40代の<wbr>女性</span>
+          <span class="chip">姿勢を<wbr>撮影して<wbr>前後を<wbr>比べる</span>
+        </div>
+      </div>
+      <div class="box c" style="flex:1">
+        <div class="hd">あなたの<wbr>目指す姿<wbr>（キャリアゴール）</div>
+        <div class="hrow" style="align-items:flex-start;gap:12px;margin-top:16px"><span class="no">1</span><div class="tx" style="font-weight:700;font-size:18px">「<span class="em">予約の<wbr>取れない<wbr>人気インストラクター</span>」<br class="x">と<wbr>して<wbr>活躍し続ける</div></div>
+        <div class="hrow" style="gap:12px;margin-top:18px"><span class="no">2</span><div class="tx" style="font-weight:700;font-size:18px">ピラティスを<wbr>通じて<wbr>心も<wbr>体も<wbr>健康に、<br class="x">プライベートも<wbr>充実させる</div></div>
+      </div>
+    </div>
+    <div class="box hrow stk" style="height:112px;gap:26px">
+      <div class="hd" style="margin:0;flex:none;font-size:24px;font-family:var(--serif)">今の<wbr>店</div>
+      <div class="tx" style="flex:1;font-size:19px">インストラクター 1人 <span class="gd">› 2人目を<wbr>募集</span><span class="nt"><wbr>（立ち上げメンバー）</span><br class="k">同じ<wbr>店内に<wbr>美容整体の<wbr>スタッフ</div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>2</span></div>
+</section></div>
+<div class="slide" data-n="3"><section class="page">
+  <div class="ch"><b>02</b>　仕事の<wbr>中身</div>
+  <div class="ttl">1対1の<wbr>レッスンと、<wbr>続けて<wbr>もらう<wbr>仕事</div>
+  <div class="main">
+    <div class="row" style="height:196px;gap:12px">
+      <div class="box" style="flex:1.45;display:flex;flex-direction:column;justify-content:center">
+        <div class="hw" style="flex-wrap:nowrap"><span class="hd" style="margin:0">会員レッスン<wbr>（目安）</span><span class="num" style="--fs:52px"><wbr>60<small>分</small></span></div>
+        <div class="bar" style="height:74px;margin-top:10px">
+          <div class="b1"><b>15分</b>美容整体</div>
+          <div class="b2"><b>35分</b>マシンピラティス</div>
+          <div class="b3"><b>10分</b>着替え・<br class="x">ふり返り</div>
+        </div>
+      </div>
+      <div class="box" style="flex:1;display:flex;flex-direction:column;padding:10px 16px">
+        <div class="hd" style="margin-bottom:4px">サポートの<wbr>仕事</div>
+        <div class="sup">
+          <div class="it" style="font-size:15px">カルテの<wbr>記入・姿勢の<wbr>撮り直し</div>
+          <div class="it" style="font-size:15px">来店の<wbr>間<wbr>隔が<wbr>空いている<wbr>会員さんへの<wbr>連絡</div>
+          <div class="it" style="font-size:15px">体験を<wbr>迷っている<wbr>方への<wbr>フォロー</div>
+          <div class="it" style="font-size:15px">ホットペッパーの<wbr>ブログ・Instagram</div>
+          <div class="it" style="font-size:15px">受付・予約・問い合わせ</div>
+          <div class="it" style="font-size:15px">開け閉め・マシンの<wbr>手入れ・掃除</div>
+        </div>
+      </div>
+    </div>
+    <div class="box hrow stk" style="flex:1;align-items:stretch;gap:16px;padding:10px 16px">
+      <div class="c" style="flex:none;width:128px;white-space:nowrap"><div class="hd" style="margin-bottom:2px">初回体験</div><span class="num" style="--fs:56px">90<small>分</small></span></div>
+      <div class="steps">
+        <div class="stp" style="flex:1.2">カウンセリング</div><div class="ar"></div>
+        <div class="stp">姿勢を<wbr>撮影</div><div class="ar"></div>
+        <div class="stp">リフォーマー<br class="x">体験</div><div class="ar"></div>
+        <div class="stp">もう<wbr>一度<wbr>撮影<br class="x">して<wbr>比べる</div><div class="ar"></div>
+        <div class="stp y" style="flex:1.2">プランの<wbr>ご案内<small>5分ほど</small></div>
+      </div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>3</span></div>
+</section></div>
+<div class="slide dup" data-n="4"><section class="page">
+  <div class="ch"><b>03</b>　入社から<wbr>6か<wbr>月の<wbr>目安</div>
+  <div class="ttl">入社から<wbr>6か<wbr>月の<wbr>目安</div>
+  <div class="main" style="gap:10px">
+    <div class="gt">
+      <div class="gh"></div><div class="gh">1か<wbr>月目</div><div class="gh">3か<wbr>月後</div><div class="gh on">6か<wbr>月後<wbr>（目標）</div>
+      <div class="rk">担当の<wbr>お客様</div>
+      <div class="s">研修しながら<br class="x">担当を<wbr>持ち始める</div>
+      <div><span class="num" style="--fs:36px">25〜30<small>名</small></span></div>
+      <div class="on"><span class="num" style="--fs:56px">50〜60<small>名</small></span></div>
+      <div class="rk">1か<wbr>月の<wbr>レッスン</div>
+      <div class="s">—</div>
+      <div><span class="num" style="--fs:26px">60<small>本ほど</small></span></div>
+      <div class="on"><span class="num" style="--fs:34px">110〜130<small>本</small></span><span class="s" style="font-size:14px">1日5〜6本</span></div>
+      <div class="rk">消化売上</div>
+      <div class="s">—</div>
+      <div><span class="num" style="--fs:26px">約50<small>万円</small></span></div>
+      <div class="on"><span class="num" style="--fs:30px">約95〜112<small>万円</small></span></div>
+      <div class="rk">月収</div>
+      <div style="flex-direction:row;gap:6px"><span class="num" style="--fs:26px">23<small>万円</small></span><span class="s">試用中</span></div>
+      <div style="flex-direction:row;gap:6px"><span class="num" style="--fs:26px">23<small>万円</small></span><span class="s">試用中</span></div>
+      <div class="on"><span class="num" style="--fs:30px">約33〜39<small>万円</small></span></div>
+    </div>
+    <div class="box c nw" style="height:38px;flex:none;padding:4px 18px;flex-direction:row;align-items:center;gap:0"><span class="hd" style="margin:0;font-size:18px">集客は<wbr>会社</span><span class="tx" style="font-weight:700">、<wbr>続けて<wbr>もらうのは<wbr>インストラクター</span></div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>4</span></div>
+</section></div>
+<div class="slide" data-n="5"><section class="page">
+  <div class="ch"><b>04</b>　やってほしい<wbr>こと</div>
+  <div class="ttl">やってほしいのは、<wbr>お客様に<wbr>続けて<wbr>通って<wbr>もらう<wbr>こと</div>
+  <div class="main">
+    <div class="row" style="flex:1;gap:16px">
+      <div class="box y c" style="flex:1.3;align-items:center;text-align:center;padding:14px 20px">
+        <div><span class="pill" style="font-size:17px;padding:2px 18px;margin-bottom:6px">やってほしい<wbr>こと</span></div>
+        <div class="kz" style="font-family:var(--serif);font-weight:800;font-size:31px;line-height:1.35">また<wbr>来たい、と<wbr>思って<wbr>もらう<wbr>こと</div>
+        <div style="width:80%;border-top:1px solid var(--gold);margin:14px 0 12px"></div>
+        <div><span class="pill" style="font-size:17px;padding:2px 18px;margin-bottom:6px">大事に<wbr>する<wbr>数字</span></div>
+        <div class="kz" style="font-family:var(--serif);font-weight:900;font-size:42px;line-height:1.3"><span class="em">既存会員様の<wbr>継続率</span></div>
+        <div class="tx" style="margin-top:8px">お客様が、<wbr>どれだけ続けて<wbr>通ってくださるか</div>
+      </div>
+      <div class="col" style="flex:1;gap:12px">
+        <div class="box c" style="flex:1;padding:12px 18px">
+          <div class="hd" style="margin-bottom:2px">なぜ</div>
+          <div class="tx" style="font-weight:700;line-height:1.5">レッスンの<wbr>質、<wbr>お客様の<wbr>満足、<wbr>インストラクターと<wbr>しての<wbr>価値が、<wbr>いちばん正確に<wbr>表れる<wbr>数字です</div>
+        </div>
+        <div class="box c" style="flex:1;padding:10px 18px">
+          <div><span class="pill off" style="font-size:17px;padding:2px 18px;margin-bottom:4px">やらなくていい<wbr>こと</span></div>
+          <div style="width:100%">
+            <div style="border-bottom:1px solid var(--line);padding:8px 4px"><span style="font-weight:800;font-size:22px">売上の<wbr>目標を<wbr>追う</span></div>
+            <div style="padding:8px 4px 2px"><span style="font-weight:800;font-size:22px">無理な<wbr>勧誘</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>5</span></div>
+</section></div>
+<div class="slide" data-n="6"><section class="page">
+  <div class="ch"><b>05</b>　働き方の<wbr>考え方</div>
+  <div class="ttl">大切に<wbr>する<wbr>順番は<wbr>「自分 → お客様 → 店舗・仲間」</div>
+  <div class="main">
+    <div class="row" style="height:186px">
+      <div class="box c" style="flex:1;padding:12px 8px"><div class="hd" style="font-family:var(--serif);font-size:30px;margin-bottom:4px">自分</div><div style="font-weight:800;font-size:22px;margin-bottom:6px"><span class="em">自分の<wbr>ために</span></div><div class="tx" style="font-weight:600">元気で<wbr>いきいきしているから、<br class="x">お客様にも<wbr>良い<wbr>対応が<wbr>できます</div></div>
+      <div class="ar"></div>
+      <div class="box c" style="flex:1;padding:12px 8px"><div class="hd" style="font-family:var(--serif);font-size:30px;margin-bottom:4px">お客様</div><div style="font-weight:800;font-size:22px;margin-bottom:6px"><span class="em">お客様を<wbr>大事に</span></div><div class="tx" style="font-weight:600">お給料は、<br class="x">お客様からいただいています</div></div>
+      <div class="ar"></div>
+      <div class="box c" style="flex:1;padding:12px 8px"><div class="hd" style="font-family:var(--serif);font-size:30px;margin-bottom:4px">店舗・仲間</div><div style="font-weight:800;font-size:22px;margin-bottom:6px"><span class="em">店舗・仲間を<wbr>大事に</span></div><div class="tx" style="font-weight:600">休む<wbr>日や<wbr>困った<wbr>ときは、<br class="x">仲間に<wbr>助けて<wbr>もらいます</div></div>
+    </div>
+    <div class="row" style="flex:1">
+      <div class="box" style="flex:1">
+        <div class="hd">合う<wbr>方</div>
+        <ul class="dot" style="margin-top:6px">
+          <li>長く<wbr>健康で<wbr>いたい</li>
+          <li>1対1で<wbr>じっくり<wbr>向き合いたい</li>
+          <li>美容整体も<wbr>覚えたい</li>
+        </ul>
+      </div>
+      <div class="box" style="flex:1">
+        <div class="hd">合わないかもしれない<wbr>方</div>
+        <ul class="dot" style="margin-top:6px">
+          <li>大人数の<wbr>グループレッスンを<wbr>教えたい</li>
+          <li>ピラティスだけを<wbr>教えたい</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>6</span></div>
+</section></div>
+<div class="slide" data-n="7"><section class="page">
+  <div class="ch"><b>06</b>　お給料</div>
+  <div class="ttl">お給料：月給25万円＋歩合</div>
+  <div class="main" style="gap:10px">
+    <div class="tx" style="font-size:19px;font-weight:600">月収は、<wbr>月の<wbr>消化売上の<wbr>35%が<wbr>目安です。<wbr>25万円を<wbr>下回る<wbr>月は、<wbr>月給の<wbr>25万円です。</div>
+    <div class="row" style="flex:1">
+      <div class="box c" style="width:364px;flex:none;padding:10px 18px">
+        <div class="hw" style="flex-wrap:nowrap;align-items:baseline;gap:10px"><span class="hd" style="margin:0;font-size:24px">月給</span><span class="num" style="--fs:68px">25<small>万円</small></span></div>
+        <div class="nt" style="font-weight:600;margin-top:4px;color:var(--ink);font-size:15px">固定残業代10時間分、<wbr>20,000円を<wbr>含みます<wbr>（試用中も<wbr>同じ）。<wbr>超過分は<wbr>全額支給します。</div>
+        <div style="border-top:1px solid var(--line);margin-top:8px;padding-top:6px" class="tx"><span style="font-weight:800;font-size:16px">試用6か月は<wbr> 月給23万円 ＋ 歩合</span></div>
+        <div class="tx" style="font-size:16px;margin-top:2px"><span class="gd">資格手当</span> ＋1〜3万円<small class="nt"><wbr>（資格に<wbr>より）</small></div>
+      </div>
+      <div class="box c" style="flex:1;padding:8px 16px">
+        <div class="hd" style="font-size:18px;margin-bottom:6px">消化売上<wbr>（税別）と<wbr>月収</div>
+        <div class="kt">
+          <div class="kh">消化売上</div><div>80万円</div><div>90万円</div><div class="on">100万円</div><div>110万円</div><div>120万円</div>
+          <div class="kh">月収</div><div class="kv">28<small>万円</small></div><div class="kv">31.5<small>万円</small></div><div class="kv on">35<small>万円</small></div><div class="kv">38.5<small>万円</small></div><div class="kv">42<small>万円</small></div>
+        </div>
+        <div class="tbl" style="margin-top:6px">
+          <div class="r" style="padding:10px 0"><div class="k" style="width:88px">お支払い</div><div class="v" style="font-size:19px;font-weight:700">月末締め・翌月25日払い</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>7</span></div>
+</section></div>
+<div class="slide" data-n="8"><section class="page">
+  <div class="ch"><b>07</b>　勤務と<wbr>休日</div>
+  <div class="ttl">勤務と<wbr>休日：実働8時間・年間休日116日</div>
+  <div class="main">
+    <div class="box hrow stk" style="height:136px;gap:22px">
+      <div class="c tc-c" style="flex:none;width:214px"><div class="hd" style="margin-bottom:4px">年間休日<wbr>（目安）</div><div><span class="num hl" style="--fs:60px">116<small>日</small></span></div></div>
+      <div style="flex:1;min-width:0">
+        <div class="hol"><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i></div>
+        <div class="leg">
+          <span style="font-weight:800"><i class="sw" style="background:var(--gold-deep)"></i>週休104日<wbr>（完全週<wbr>休2日）</span>
+        </div>
+        <div class="leg" style="margin-top:4px">
+          <span>＋</span>
+          <span><i class="sw" style="background:var(--gold)"></i>年末年始6日<wbr>（12/29〜1/3）</span>
+          <span><i class="sw" style="background:var(--gold-pale)"></i><wbr>ゴールデンウィーク3日</span>
+          <span><i class="sw" style="background:var(--gold-wash)"></i>夏3日</span>
+        </div>
+      </div>
+    </div>
+    <div class="row" style="flex:1">
+      <div class="box c" style="flex:1">
+        <div class="hd">勤務時間</div>
+        <div class="hrs">
+          <div class="lr">最終受付 18:00</div>
+          <div class="band"><div class="w">実働8時間・休憩60分</div><div class="e"></div></div>
+          <div class="ax"><span>10:00</span><span>19:00</span></div>
+        </div>
+      </div>
+      <div class="box c" style="flex:1.15;padding:4px 18px">
+        <div class="tbl">
+          <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">休み</div><div class="v">完全週<wbr>休2日<span class="sp"></span>連休は<wbr>事前に<wbr>相談</div></div>
+          <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">有給</div><div class="v">入社6か<wbr>月後に<wbr>10日<span class="sp"></span>産休・育休・慶弔</div></div>
+          <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">福利厚生</div><div class="v">社会保険完備・交通費<wbr>（上限あり）</div></div>
+          <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">場所</div><div class="v">アポロビル7階<br class="k"><small>谷町線 天王寺駅 徒歩5分・御堂筋線 徒歩6分<br class="k">大阪市阿倍野区阿倍野筋<wbr><span class="nb">1-5-31</span></small></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>8</span></div>
+</section></div>
+<div class="slide dup" data-n="9"><section class="page">
+  <div class="ch"><b>08</b>　入社から、<wbr>その<wbr>先まで</div>
+  <div class="ttl">入社から、<wbr>その<wbr>先まで</div>
+  <div class="main">
+    <div class="row" style="height:88px">
+      <div class="box c tc-c" style="flex:1;font-weight:800;font-size:22px">応募</div>
+      <div class="ar"></div>
+      <div class="box c tc-c" style="flex:1;font-weight:800;font-size:22px">面接</div>
+      <div class="ar"></div>
+      <div class="box c tc-c" style="flex:1.7;font-weight:800;font-size:22px;white-space:nowrap">結果の<wbr>ご連絡</div>
+      <div class="ar"></div>
+      <div class="box c tc-c" style="flex:1;font-weight:800;font-size:22px">研修</div>
+      <div class="ar"></div>
+      <div class="box y c tc-c" style="flex:1.9"><div style="font-weight:800;font-size:22px">勤務開始</div><div class="nt" style="font-weight:600;font-size:15px;color:var(--ink)">2026年12月〜<br class="x">2027年1月ごろ</div></div>
+    </div>
+    <div class="row" style="flex:1">
+      <div class="box" style="flex:1.3">
+        <div class="hd">本人の<wbr>希望に<wbr>合わせて</div>
+        <div class="stairs" style="margin-top:6px">
+          <div class="s s1">インストラクター</div>
+          <div class="s s2">後輩に<wbr>教える<wbr>リーダー</div>
+          <div class="s s3">店長</div>
+          <div class="s s4">マネージャー<small>店が<wbr>増えれば</small></div>
+        </div>
+      </div>
+      <div class="col" style="flex:1">
+        <div class="box y c tc-c" style="flex:1">
+          <div style="font-family:var(--serif);font-weight:800;font-size:22px;line-height:1.55">わからない<wbr>ことは、<br class="x">面接の<wbr>ときに<br class="x">お気軽に<wbr>お聞きください</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft"><span>ReLUMI pilates 天王寺</span><span>9</span></div>
+</section></div>
+</div>
 <div class="foot"><a class="pdf" href="hatarakikata_ReLUMI-pilates.pdf">PDFで見る・保存する</a></div>
 </div>
 <script>
 (function () {
+  var root = document.documentElement;
+  var wideSlides = document.querySelectorAll('#wide .slide');
+  var phoneSlides = document.querySelectorAll('#phone .slide');
+  var bar = document.querySelector('.vbar');
+  var btns = bar.querySelectorAll('button');
   function fit() {
-    var s = document.querySelectorAll('.slide');
-    var narrow = window.matchMedia('(max-width: 699px)').matches;
-    for (var i = 0; i < s.length; i++) {
-      var k = s[i].clientWidth / 960;
-      s[i].firstElementChild.style.transform = narrow ? '' : 'scale(' + k + ')';
+    var wide = root.getAttribute('data-view') !== 'phone';
+    if (!wide) return;
+    for (var i = 0; i < wideSlides.length; i++) {
+      var k = wideSlides[i].clientWidth / 960;
+      wideSlides[i].firstElementChild.style.transform = 'scale(' + k + ')';
     }
   }
-  fit();
+  function mark() {
+    var v = root.getAttribute('data-view');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].setAttribute('aria-pressed', btns[i].getAttribute('data-v') === v ? 'true' : 'false');
+    }
+  }
+  function show(v) {
+    if (root.getAttribute('data-view') === v) return;
+    // いま読んでいるスライドを、切り替えたあとも先頭に出す
+    var off = getComputedStyle(bar).position === 'sticky' ? bar.offsetHeight : 0;
+    var from = v === 'phone' ? wideSlides : phoneSlides;
+    var to = v === 'phone' ? phoneSlides : wideSlides;
+    var cur = -1;
+    for (var i = 0; i < from.length; i++) {
+      if (from[i].getBoundingClientRect().bottom > off + 40) { cur = i; break; }
+    }
+    root.setAttribute('data-view', v);
+    fit(); mark();
+    if (cur > 0) window.scrollBy(0, to[cur].getBoundingClientRect().top - off);
+  }
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () { show(this.getAttribute('data-v')); });
+  }
+  if (!root.getAttribute('data-view')) root.setAttribute('data-view', 'wide');
+  mark(); fit();
   window.addEventListener('resize', fit);
   window.addEventListener('load', fit);
 })();

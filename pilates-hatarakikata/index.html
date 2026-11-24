@@ -243,7 +243,7 @@
   @media screen {
   html[data-view=phone] #wide { display: none; }
   html:not([data-view=phone]) #phone { display: none; }
-  html[data-view=phone], html[data-view=phone] body { background: var(--ivory); }
+  html[data-view=phone], html[data-view=phone] body { background: #efe7d8; }
 html[data-view=phone] .kz{white-space: normal; font-size: 32px !important;}
 html[data-view=phone] .fx{white-space: normal; font-size: 20px;}
 html[data-view=phone] .sup .it{padding: 8px 0;}
@@ -282,20 +282,23 @@ html[data-view=phone] .gt > div:nth-child(n+18):nth-child(-n+20)::before{content
 html[data-view=phone] .gt > div::before{color: var(--gold-deep); font-weight: 800; font-size: 15px; text-align: left; white-space: nowrap;}
 html[data-view=phone] .box.nw{height: auto !important; flex-direction: column !important; align-items: flex-start !important; gap: 2px !important; padding: 8px 14px !important;}
 html[data-view=phone] .wrap{max-width: 560px; padding: 0;}
-html[data-view=phone] .vbar{margin: 0 0 6px;}
-html[data-view=phone] .slide{aspect-ratio: auto; height: auto; overflow: visible; margin: 0;}
+html[data-view=phone] .vbar{margin: 0 0 14px; background: #efe7d8;}
+html[data-view=phone] .slide{width: auto; aspect-ratio: auto; height: auto; overflow: visible; margin: 0 12px 28px; background: var(--ivory);
+    border: 1px solid var(--gold-pale); border-radius: 13px; box-shadow: 0 2px 10px rgba(42,39,35,.08);}
 html[data-view=phone] .slide .page{position: static; width: auto; height: auto; transform: none !important; margin: 0; overflow: visible;
-    padding: 30px 20px 28px; border-top: 1px solid var(--gold-pale);
+    padding: 30px 20px 28px; background: transparent;
     font-size: 16px; line-height: 1.75; word-break: keep-all; overflow-wrap: break-word; line-break: strict;}
-html[data-view=phone] .slide:first-child .page{border-top: 0;}
 html[data-view=phone] .page br.x{display: none;}
 html[data-view=phone] .page .nb{white-space: nowrap;}
 html[data-view=phone] .page .ft{display: none;}
-html[data-view=phone] .page .ch{position: static; display: flex; align-items: baseline; gap: 10px; font-size: 16px; white-space: normal; letter-spacing: .04em; margin: 0 0 2px;}
-html[data-view=phone] .page .ch b{font-family: var(--serif); font-weight: 800; font-size: 34px; line-height: 1; letter-spacing: .04em;}
+html[data-view=phone] .page .ch{position: sticky; top: var(--vbar-h, 61px); z-index: 5; display: flex; align-items: baseline; gap: 2px;
+    margin: -30px -20px 14px; padding: 10px 20px; background: var(--gold-deep); color: #fff;
+    border-radius: 12px 12px 0 0; font-size: 18px; font-weight: 800; white-space: nowrap; letter-spacing: .04em;}
+html[data-view=phone] .page .ch b{color: #fff; font-family: var(--serif); font-weight: 800; font-size: 30px; line-height: 1; letter-spacing: .04em;}
+html[data-view=phone] .page .ch::after{content: attr(data-pg); margin-left: auto; padding-left: 8px; font-size: 15px; font-weight: 700; letter-spacing: .04em;}
 html[data-view=phone] .page .ttl{position: static; width: auto; font-size: 23px; line-height: 1.5; white-space: normal; margin: 6px 0 18px;}
 html[data-view=phone] .slide.dup .ttl{display: none;}
-html[data-view=phone] .slide.dup .ch{margin-bottom: 16px;}
+html[data-view=phone] .slide.dup .ch{margin-bottom: 20px;}
 html[data-view=phone] .page .main{position: static; width: auto; height: auto; gap: 12px;}
 html[data-view=phone] .page .main [style*="height"]{height: auto !important;}
 html[data-view=phone] .page .main [style*="width"]{width: auto !important;}
@@ -680,7 +683,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="cft">ReLUMI pilates 天王寺<wbr>（美容整体ReLUMI）<wbr>／2026年11月版</div>
 </section></div>
 <div class="slide" data-n="2"><section class="page">
-  <div class="ch"><b>01</b>　目指す姿</div>
+  <div class="ch" data-pg="1/8"><b>01</b>　目指す姿</div>
   <div class="ttl">姿勢美人に<wbr>なれる<wbr>店</div>
   <div class="main">
     <div class="row" style="flex:1">
@@ -711,7 +714,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>2</span></div>
 </section></div>
 <div class="slide" data-n="3"><section class="page">
-  <div class="ch"><b>02</b>　仕事の<wbr>中身</div>
+  <div class="ch" data-pg="2/8"><b>02</b>　仕事の<wbr>中身</div>
   <div class="ttl">1対1の<wbr>レッスンと、<wbr>続けて<wbr>もらう<wbr>仕事</div>
   <div class="main">
     <div class="row" style="height:196px;gap:12px">
@@ -749,7 +752,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>3</span></div>
 </section></div>
 <div class="slide dup" data-n="4"><section class="page">
-  <div class="ch"><b>03</b>　入社から<wbr>6か<wbr>月の<wbr>目安</div>
+  <div class="ch" data-pg="3/8"><b>03</b>　入社から<wbr>6か<wbr>月の<wbr>目安</div>
   <div class="ttl">入社から<wbr>6か<wbr>月の<wbr>目安</div>
   <div class="main" style="gap:10px">
     <div class="gt">
@@ -776,7 +779,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>4</span></div>
 </section></div>
 <div class="slide" data-n="5"><section class="page">
-  <div class="ch"><b>04</b>　やってほしい<wbr>こと</div>
+  <div class="ch" data-pg="4/8"><b>04</b>　やってほしい<wbr>こと</div>
   <div class="ttl">やってほしいのは、<wbr>お客様に<wbr>続けて<wbr>通って<wbr>もらう<wbr>こと</div>
   <div class="main">
     <div class="row" style="flex:1;gap:16px">
@@ -806,7 +809,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>5</span></div>
 </section></div>
 <div class="slide" data-n="6"><section class="page">
-  <div class="ch"><b>05</b>　働き方の<wbr>考え方</div>
+  <div class="ch" data-pg="5/8"><b>05</b>　働き方の<wbr>考え方</div>
   <div class="ttl">大切に<wbr>する<wbr>順番は<wbr>「自分 → お客様 → 店舗・仲間」</div>
   <div class="main">
     <div class="row" style="height:186px">
@@ -837,7 +840,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>6</span></div>
 </section></div>
 <div class="slide" data-n="7"><section class="page">
-  <div class="ch"><b>06</b>　お給料</div>
+  <div class="ch" data-pg="6/8"><b>06</b>　お給料</div>
   <div class="ttl">お給料：月給25万円＋歩合</div>
   <div class="main" style="gap:10px">
     <div class="tx" style="font-size:19px;font-weight:600">月収は、<wbr>月の<wbr>消化売上の<wbr>35%が<wbr>目安です。<wbr>25万円を<wbr>下回る<wbr>月は、<wbr>月給の<wbr>25万円です。</div>
@@ -863,7 +866,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>7</span></div>
 </section></div>
 <div class="slide" data-n="8"><section class="page">
-  <div class="ch"><b>07</b>　勤務と<wbr>休日</div>
+  <div class="ch" data-pg="7/8"><b>07</b>　勤務と<wbr>休日</div>
   <div class="ttl">勤務と<wbr>休日：実働8時間・年間休日116日</div>
   <div class="main">
     <div class="box hrow stk" style="height:136px;gap:22px">
@@ -895,7 +898,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
           <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">休み</div><div class="v">完全週<wbr>休2日<span class="sp"></span>連休は<wbr>事前に<wbr>相談</div></div>
           <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">有給</div><div class="v">入社6か<wbr>月後に<wbr>10日<span class="sp"></span>産休・育休・慶弔</div></div>
           <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">福利厚生</div><div class="v">社会保険完備・交通費<wbr>（上限あり）</div></div>
-          <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">場所</div><div class="v">アポロビル7階<br class="k"><small>谷町線 天王寺駅 徒歩5分・御堂筋線 徒歩6分<br class="k">大阪市阿倍野区阿倍野筋<wbr><span class="nb">1-5-31</span></small></div></div>
+          <div class="r" style="padding:5px 0"><div class="k" style="width:74px;font-size:17px">場所</div><div class="v">アポロビル7階<br class="k"><small>谷町線 天王寺駅 徒歩5分・御堂筋線 徒歩6分<br class="k">大阪市<wbr>阿倍野区<wbr>阿倍野筋<wbr><span class="nb">1-5-31</span></small></div></div>
         </div>
       </div>
     </div>
@@ -903,7 +906,7 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
   <div class="ft"><span>ReLUMI pilates 天王寺</span><span>8</span></div>
 </section></div>
 <div class="slide dup" data-n="9"><section class="page">
-  <div class="ch"><b>08</b>　入社から、<wbr>その<wbr>先まで</div>
+  <div class="ch" data-pg="8/8"><b>08</b>　入社から、<wbr>その<wbr>先まで</div>
   <div class="ttl">入社から、<wbr>その<wbr>先まで</div>
   <div class="main">
     <div class="row" style="height:88px">
@@ -954,6 +957,13 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
       wideSlides[i].firstElementChild.style.transform = 'scale(' + k + ')';
     }
   }
+  // 章の帯を止める位置: 切り替えバーが画面上に貼り付いているときだけ、その高さ。測れないときはCSSの既定値（61px）
+  function barH() {
+    try {
+      var h = getComputedStyle(bar).position === 'sticky' ? bar.offsetHeight : 0;
+      if (h > 0 || getComputedStyle(bar).position !== 'sticky') root.style.setProperty('--vbar-h', h + 'px');
+    } catch (e) {}
+  }
   function mark() {
     var v = root.getAttribute('data-view');
     for (var i = 0; i < btns.length; i++) {
@@ -971,16 +981,16 @@ html[data-view=phone] .cover .cft{display: block; margin-top: 24px;}
       if (from[i].getBoundingClientRect().bottom > off + 40) { cur = i; break; }
     }
     root.setAttribute('data-view', v);
-    fit(); mark();
+    fit(); mark(); barH();
     if (cur > 0) window.scrollBy(0, to[cur].getBoundingClientRect().top - off);
   }
   for (var i = 0; i < btns.length; i++) {
     btns[i].addEventListener('click', function () { show(this.getAttribute('data-v')); });
   }
   if (!root.getAttribute('data-view')) root.setAttribute('data-view', 'wide');
-  mark(); fit();
-  window.addEventListener('resize', fit);
-  window.addEventListener('load', fit);
+  mark(); fit(); barH();
+  window.addEventListener('resize', function () { fit(); barH(); });
+  window.addEventListener('load', function () { fit(); barH(); });
 })();
 </script>
 </body>

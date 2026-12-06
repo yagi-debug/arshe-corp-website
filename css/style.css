@@ -300,6 +300,75 @@ ul {
     margin-top: 1rem;
 }
 
+/* 代表メッセージの続き: 大切にする順番 */
+.message-order {
+    margin-top: 2.5rem;
+    padding-top: 2rem;
+    border-top: 1px solid #eee;
+    margin-bottom: 0;
+}
+
+@media (min-width: 769px) {
+    .message-order {
+        word-break: auto-phrase;
+    }
+}
+
+.message-order-list {
+    list-style: none;
+    margin-top: 2rem;
+}
+
+.message-order-list li {
+    padding: 1.5rem 0;
+    border-bottom: 1px dashed #e5ddc9;
+}
+
+.message-order-list li:first-child {
+    padding-top: 0;
+}
+
+.message-order-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.message-order-list li p {
+    color: #555;
+    margin-bottom: 0;
+}
+
+.message-order-list .message-order-name {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    font-family: var(--font-serif);
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--primary-color);
+    margin-bottom: 0.6rem;
+}
+
+.message-order-closing {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid #eee;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.message-order-num {
+    flex: none;
+    width: 1.9rem;
+    height: 1.9rem;
+    border-radius: 50%;
+    background: var(--accent-color);
+    color: #fff;
+    font-size: 0.9rem;
+    line-height: 1.9rem;
+    text-align: center;
+}
+
 @media (max-width: 768px) {
     .message-card {
         padding: 2rem 1.5rem;
